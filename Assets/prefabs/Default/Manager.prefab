@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &913234705214039550
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 913234705214039544}
+  - component: {fileID: 913234705214039545}
+  m_Layer: 0
+  m_Name: Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &913234705214039544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 913234705214039550}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.22869301, y: 0.6393702, z: 6.691951}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &913234705214039545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 913234705214039550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e651767b080c7849a0e9498bf302f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Playing: 0
+  ObsticlesSpeed: 10
+  ObsticlesNum: 0
+  LevelNum: 1
+  LevelsNum: 1
+  ProgressLevel: 1
+  MaxLevels: 50
+  LevelPart_start: {fileID: 3522379243054768941, guid: 004dd7588aba1024bb8c65c202ae66cc, type: 3}
+  LevelParts:
+  - {fileID: 1137207402329123860, guid: 297d4943ec0f4ad4d8007b93439c07fc, type: 3}
+  - {fileID: 7473686570943619168, guid: 4a325e3413adeb64faa896cc4b192277, type: 3}
+  - {fileID: 8120377283804062190, guid: 7f6b569c69fc58342904736c38138031, type: 3}
+  - {fileID: 4562579213507728635, guid: 43b34eedbb2a6214f82b45cefbbcf1e0, type: 3}
+  - {fileID: 4518256271692275733, guid: 3d1998f0175dde0448aa6d5948ee6d6b, type: 3}
+  FinishLine: {fileID: 3393754726195259329, guid: 9a1f07b76a955264f9b0d23d51db70be, type: 3}
+  Player: {fileID: 0}
+  Spawner: {fileID: 0}
+  Destroyer: {fileID: 0}
+  Camera: {fileID: 0}
+  CameraPlayPoint: {fileID: 0}
+  CameraPreviewPoint: {fileID: 0}
+  playerController: {fileID: 0}
+  ButtonsHolder: {fileID: 0}
+  LevelButton: {fileID: 7020964729122293801, guid: 7e8152b1180dba24aa07b9842c5373e9, type: 3}
+  ScoreUI: {fileID: 0}
+  MoneyUI: {fileID: 0}
+  HighScoreUI: {fileID: 0}
+  MainMenuCanvas: {fileID: 0}
+  LevelsCanvas: {fileID: 0}
+  PlayingCanvas: {fileID: 0}
+  PauseCanvas: {fileID: 0}
+  WinCanvas: {fileID: 0}
+  GameOverCanvas: {fileID: 0}
+  SettingsCanvas: {fileID: 0}
+  LevelButtons: []
